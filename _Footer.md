@@ -1,1 +1,1 @@
-Terre Virtuelle
+NaVisu free project for marine navigation software in 3D.
