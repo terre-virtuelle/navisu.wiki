@@ -23,9 +23,9 @@ The navisu-model contains differents data model and parsers for :
 
 ### Parsers :
 A frontal parser distribute the stream of data to different specialized parsers.
--- NMEA183 sentences analysed : 
-![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/nmea/nmea.png)
 * We use [ANTLR](http://www.antlr.org/) and [ANTLRWorks](http://www.antlr3.org/works/)
 * All 28 Ais sentences are parsed with the Esi Ais Parser [EsiAisParser](http://sourceforge.net/p/esiaisparser)
 * GPSd sentences are parsed [GPSd](http://www.catb.org/gpsd/)
 * N2K parser use the project [canboat](https://github.com/canboat/canboat)
+* NMEA183 sentences analysed : 
+![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/nmea/nmea.png)
