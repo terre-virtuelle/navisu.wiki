@@ -3,6 +3,8 @@
 The project is composed with Gradle and sub-projects Gradle
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/gradle.png)
 ## Architecture :
+![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/dataserver/dataServer_3.png)
+
 The core is a client-server architecture.
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/dataserver/deploiement_1.png)
 The server receive NMEA data from USB, http, ..., parse these data and send on request from client the data in xml format.
