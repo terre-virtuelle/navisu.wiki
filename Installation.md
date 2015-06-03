@@ -8,4 +8,3 @@ It currently develop on :
 * Windows 7, 8 
 * Linux 
 
-http://www.worldwindcentral.com/wiki/Video_Card_Compatibility
