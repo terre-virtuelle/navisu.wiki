@@ -11,7 +11,7 @@ We use the Vert.x framework : [Vert.x](http://vertx.io/) for multiplexing data a
 ### Components 
 All the application use component-based sofware engineering from C3 framework : [C3](http://c3.capcaval.org/)
 ## Models : 
-The navisu-model contains different data model and parsers for : 
+The navisu-domain module, contains different data model and parsers for : 
 * NMEA data
 * Bathymetry
 * Charts (GeoTiff, BSB/KAP, S57)
