@@ -9,7 +9,8 @@ The server receive NMEA data from USB, http, ..., parse these data and send on r
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/dataServer_3.png)
 We use the Vert.x framework : [Vert.x](http://vertx.io/)
 ### The application use components technologie from C3 framework : [C3](http://c3.capcaval.org/)
-## Models : the navisu-model contains differents data model and parsers for NMEA data.
+## Models : 
+The navisu-model contains differents data model and parsers for NMEA data.
 Bathymetry, charts, currents, devices, geometry, gpx, nmea, ship, ...
 ## Parsers :
 A frontal parser distribute the stream of data to different specialized parsers.
