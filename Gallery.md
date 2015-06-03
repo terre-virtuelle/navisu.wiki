@@ -12,7 +12,7 @@ We use the Vert.x framework : [Vert.x](http://vertx.io/)
 ## Models : 
 The navisu-model contains differents data model and parsers for NMEA data.
 Bathymetry, charts, currents, devices, geometry, gpx, nmea, ship, ...
-## Parsers :
+### Parsers :
 A frontal parser distribute the stream of data to different specialized parsers.
 -- NMEA183 sentences analysed : 
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/nmea/nmea.png)
