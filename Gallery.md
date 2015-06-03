@@ -11,8 +11,15 @@ We use the Vert.x framework : [Vert.x](http://vertx.io/) for multiplexing data, 
 ### Components 
 The application use components technologie from C3 framework : [C3](http://c3.capcaval.org/)
 ## Models : 
-The navisu-model contains differents data model and parsers for NMEA data.
-Bathymetry, charts, currents, devices, geometry, gpx, nmea, ship, ...
+The navisu-model contains differents data model and parsers for : 
+* NMEA data
+* Bathymetry
+* Charts (GeoTiff, BSB/KAP, S57)
+* NetCDF (Grib)
+* Devices 
+* Geometry
+* Gpx
+* Ship, ...
 ### Parsers :
 A frontal parser distribute the stream of data to different specialized parsers.
 -- NMEA183 sentences analysed : 
