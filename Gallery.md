@@ -19,7 +19,8 @@ The navisu-model contains differents data model and parsers for :
 * Devices 
 * Geometry
 * Gpx
-* Ship, 
+* Ship 
+
 ### Parsers :
 A frontal parser distribute the stream of data to different specialized parsers.
 -- NMEA183 sentences analysed : 
