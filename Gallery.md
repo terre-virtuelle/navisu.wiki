@@ -10,5 +10,9 @@ The server receive NMEA data from USB, http, ..., parse these data and send on r
 ## Models : the navisu-model contains differents data model and parsers for NMEA data.
 Bathymetry, charts, currents, devices, geometry, gpx,nmea, ship, ...
 ## Parsers :
-NMEA183 sentences analysed : 
+-- NMEA183 sentences analysed : 
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/nmea/nmea.png)
+
+-- All 28 Ais sentences are parsed with teh Esi Ais Parser [GPSd](http://sourceforge.net/p/esiaisparser)/wiki/ESI%20AIS%20Parser%20License/
+-- GPSd sentences are parsed [GPSd](http://www.catb.org/gpsd/)
+-- N2K parser use the project [canboat](https://github.com/canboat/canboat)
