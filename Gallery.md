@@ -1,6 +1,6 @@
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/leMinou.png)
 ## Structure :
-#--# 1 The project is composed with Gradle and sub-projects Gradle
+#-- 1 The project is composed with Gradle and sub-projects Gradle
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/gradle.png)
 ## Architecture :
 The core is a client-server architecture : sub-project navisu-server
