@@ -1,13 +1,13 @@
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/leMinou.png)
 ## Structure :
-#-- 1 The project is composed with Gradle and sub-projects Gradle
+###-- 1 The project is composed with Gradle and sub-projects Gradle
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/gradle.png)
 ## Architecture :
 The core is a client-server architecture : sub-project navisu-server
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/dataserver/deploiement_1.png)
 The server receive NMEA data from USB, http, ..., parse these data and send on request from client the data in xml format.
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/dataServer_3.png)
-#--2 The application use components technologie forn C3 framework : [C3](http://c3.capcaval.org/)
+###--2 The application use components technologie forn C3 framework : [C3](http://c3.capcaval.org/)
 ## Models : the navisu-model contains differents data model and parsers for NMEA data.
 Bathymetry, charts, currents, devices, geometry, gpx, nmea, ship, ...
 ## Parsers :
