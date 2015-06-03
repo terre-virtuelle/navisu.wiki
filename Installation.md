@@ -8,5 +8,5 @@ Video card compatibility may be test here : [Compatibility](http://www.worldwind
 
 It currently develop on :
 * Windows 7, 8 
-* Linux 
+* Linux Ubuntu
 
