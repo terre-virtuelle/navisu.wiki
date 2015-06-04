@@ -9,6 +9,7 @@ Video card compatibility may be test here : [Compatibility](http://www.worldwind
 * Java 8 (jdk)
 * We use the IDE NetBeans and Eclipse, with Gradle plugin
 * Only for Linux you must install Gdal library. [gdal](http://gdal.gloobe.org/install.html)
+
 ### Installation
 * Clone the project
 * Select the sub-project navisu-launcher
