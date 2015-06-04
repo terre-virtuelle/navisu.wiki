@@ -1,5 +1,3 @@
-## Platforms
-
 ### Requirements : 
 * A 3D video card with updated drivers is necessary.
 NaVisu use the WordlWind API from NASA [WWJ](http://worldwind.arc.nasa.gov/java/).
