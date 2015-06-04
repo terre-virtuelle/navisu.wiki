@@ -2,11 +2,10 @@
 * A 3D video card with updated drivers is necessary.
 NaVisu use the WordlWind API from NASA [WWJ](http://worldwind.arc.nasa.gov/java/).
 Video card compatibility may be test here : [Compatibility](http://www.worldwindcentral.com/wiki/Video_Card_Compatibility) 
-* It currently develop on :
- Windows 7, 8, and Linux Ubuntu
+* It currently develop on : Windows 7, 8, and Linux Ubuntu
 * Java 8 (jdk)
 * We use the IDE NetBeans and Eclipse, with Gradle plugin
-* Only for Linux you must install Gdal library. [gdal](http://gdal.gloobe.org/install.html)
+* Only for Linux you must install Gdal library : [gdal](http://gdal.gloobe.org/install.html)
 
 ### Installation
 * Clone the project
