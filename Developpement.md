@@ -11,4 +11,4 @@ Video card compatibility may be test here : [Compatibility](http://www.worldwind
 * Clone the project
 * Select the sub-project navisu-launcher
 * run
-* l
+
