@@ -17,5 +17,5 @@ Video card compatibility may be test here : [Compatibility](http://www.worldwind
 
 navisu-launcher/properties/user.properties
 
-### Data
+### Data :
 * A lot of free data, are in the navisu-launcher/data directory
