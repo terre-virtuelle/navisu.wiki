@@ -12,7 +12,7 @@ Video card compatibility may be test here : [Compatibility](http://www.worldwind
 * Select the sub-project navisu-launcher
 * run
 
-### User parameters
+### User's parameters
 * If you have a lot of charts S57 format, field out s57ChartsDir field of 
 
 navisu-launcher/properties/user.properties
