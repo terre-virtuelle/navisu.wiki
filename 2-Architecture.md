@@ -31,5 +31,3 @@ A frontal parser distribute the stream of data to different specialized parsers.
 * N2K parser use the project [canboat](https://github.com/canboat/canboat)
 * NMEA183 sentences analysed : 
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/nmea/nmea.png)
-
-777
