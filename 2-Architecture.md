@@ -1,4 +1,4 @@
-![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/leMinou.png)
+
 ## Structure :
 ### The project is a Gradle's project : [gradle](https://gradle.org/)
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/gradle.png)
