@@ -7,12 +7,12 @@ Video card compatibility may be test here : [Compatibility](http://www.worldwind
 * We use the IDE NetBeans and Eclipse, with Gradle plugin
 * Only for Linux you must install Gdal library : [gdal](http://gdal.gloobe.org/install.html)
 
-### Installation
+### Installation :
 * Clone the project
 * Select the sub-project navisu-launcher
 * run
 
-### User's parameters
+### User's parameters :
 * If you have a lot of charts S57 format, field out s57ChartsDir field of 
 
 navisu-launcher/properties/user.properties
