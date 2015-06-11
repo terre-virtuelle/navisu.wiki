@@ -4,7 +4,8 @@ NaVisu use the WordlWind API from NASA [WWJ](http://worldwind.arc.nasa.gov/java/
 Video card compatibility may be test here : [Compatibility](http://www.worldwindcentral.com/wiki/Video_Card_Compatibility) 
 * It currently develop on : Windows 7, 8, and Linux Ubuntu
 * Java 8 (jdk)
-* We use the IDE NetBeans and Eclipse, with Gradle plugin
+* We use the IDE NetBeans, IntelliJ IDEA and Eclipse, with Gradle plugin
+* Install Gradle and field out Gradle directory in your IDE
 * Only for Linux you must install Gdal library : [gdal](http://gdal.gloobe.org/install.html)
 
 ### Installation :
