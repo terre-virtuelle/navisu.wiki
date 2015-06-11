@@ -13,7 +13,9 @@ Video card compatibility may be test here : [Compatibility](http://www.worldwind
 * run
 
 ### User parameters
-* If you have a lot of charts, field out s57ChartsDir field of navisu-launcher/properties/user.properties
+* If you have a lot of charts S57 format, field out s57ChartsDir field of 
+
+navisu-launcher/properties/user.properties
 
 ### Data
 * A lot of free data, are in the navisu-launcher/data directory
