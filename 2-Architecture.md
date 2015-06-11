@@ -10,6 +10,8 @@ The server receive NMEA data from USB, http, ..., parse these data and send on r
 We use the Vert.x framework : [Vert.x](http://vertx.io/) for multiplexing data and for the different servers.
 ### Components 
 All the application use component-based sofware engineering from C3 framework : [C3](http://c3.capcaval.org/)
+ ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/component.png)
+
 ## Models : 
 The navisu-domain module, contains different data model and parsers for : 
 * NMEA data
