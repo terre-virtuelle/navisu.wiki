@@ -3,7 +3,7 @@
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/carto/3.png)
 
 ### GeoTif
-![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/carto/geotif1.png)
+![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/carto/geoTif1.png)
 
 ## Vector
 ### S57 IHO
