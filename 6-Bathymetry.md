@@ -1,1 +1,1 @@
-![](navisu/documentation/fr/src/dev/images/bathy/bathy_5.png)Bathymetry
+![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_5.png)
