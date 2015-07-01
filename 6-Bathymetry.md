@@ -1,1 +1,1 @@
-Bathymetry
+![](navisu/documentation/fr/src/dev/images/bathy/bathy_5.png)Bathymetry
