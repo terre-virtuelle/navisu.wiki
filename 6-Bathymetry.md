@@ -1,7 +1,7 @@
-![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_7.png)
+![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_9.png)
 Images from EMODnet site
 
-![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_9.png)
+![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_7.png)
 Images from GEBCO site
 
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_8.png)
