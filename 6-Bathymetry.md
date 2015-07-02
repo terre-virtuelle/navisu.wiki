@@ -1,11 +1,11 @@
+### Images from [EMODnet wms](http://www.emodnet.eu/bathymetry) 
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_9.png)
-Images from [EMODnet wms](http://www.emodnet.eu/bathymetry) 
 
+### Images from [GEBCO wms](http://www.gebco.net/)
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_7.png)
-Images from [GEBCO wms](http://www.gebco.net/)
 
+### Images are on 3D floor
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_8.png)
-Images are on 3D floor
 
+### Cartography S57 and bathymetry together
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/bathy/bathy_5.png)
-Cartography S57 and bathymetry together
