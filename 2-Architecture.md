@@ -7,7 +7,7 @@ The core is a client-server architecture : sub-project navisu-server
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/dataserver/deploiement_1.png)
 The server receive NMEA data from USB, http, ..., parse these data and send on request from client the data in xml format.
 ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/dataServer_3.png)
-We use the Vert.x framework : [Vert.x](http://vertx.io/) for multiplexing data and for the different servers.
+We use the Vert.x framework : [Vert.x](http://vertx.io/) for multiplexing data and for the different clients and servers.
 ### Components 
 All the application use component-based sofware engineering from C3 framework : [C3](http://c3.capcaval.org/)
  ![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/component.png)
