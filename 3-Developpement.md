@@ -22,6 +22,7 @@ s57ChartsDir=_"My chart's directory"_
 
 ### Caches properties :
 * Check navisu-launcher/properties/caches.properties is clean : 
+
 Grib=
 
 Magnetic=
