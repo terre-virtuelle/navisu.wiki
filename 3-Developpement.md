@@ -18,5 +18,17 @@ Video card compatibility may be test here : [Compatibility](http://www.worldwind
 
 navisu-launcher/properties/user.properties
 
+s57ChartsDir=_"My chart's directory"_
+
+### Caches properties
+* Check navisu-launcher/properties/caches.properties is clean : 
+Grib=
+Magnetic=
+S57=
+Gpx=
+KML=
+dataDir=
+BSB/KAP=
+
 ### Data :
 * A lot of free data, are in the navisu-launcher/data directory
