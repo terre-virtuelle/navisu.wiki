@@ -40,3 +40,6 @@ BSB/KAP=
 
 ### Data :
 * A lot of free data, are in the navisu-launcher/data directory
+
+### Documentation
+* [Technical documentation](https://github.com/terre-virtuelle/navisu/tree/master/documentation/fr/pdf)
