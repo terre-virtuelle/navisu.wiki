@@ -20,7 +20,7 @@ navisu-launcher/properties/user.properties
 
 s57ChartsDir=_"My chart's directory"_
 
-### Caches properties
+### Caches properties :
 * Check navisu-launcher/properties/caches.properties is clean : 
 Grib=
 
