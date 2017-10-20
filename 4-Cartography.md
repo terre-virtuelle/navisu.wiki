@@ -11,4 +11,4 @@
 
 ## Mixed
 ### GeoTiff & S57
-![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/carto/7076_S57.png)
+![](https://github.com/terre-virtuelle/navisu/NaVisu-documentation/NaVisu-documentation/fr/src/dev/images/carto/0.png)
