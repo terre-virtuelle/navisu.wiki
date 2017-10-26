@@ -7,7 +7,7 @@
 
 ## Vector
 ### S57 IHO
-![](https://github.com/terre-virtuelle/navisu/blob/master/documentation/fr/src/dev/images/carto/s57.png)
+![](https://github.com/terre-virtuelle/NaVisu-documentation/blob/master/NaVisu-documentation/wiki/cartogaphy/s57.png)
 
 ## Mixed
 ### GeoTiff & S57
