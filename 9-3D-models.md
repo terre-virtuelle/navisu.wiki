@@ -1,4 +1,4 @@
-<img src="https://raw.github.com/terre-virtuelle/navisu/master/branding/navisu-logo.png" width="80" /> ## 3d models 
+<img src="https://raw.github.com/terre-virtuelle/navisu/master/branding/navisu-logo.png" width="80" />
 ### Kml models [Thank's Cathy](http://cathy.tritschler.pagesperso-orange.fr/)
 
 ![](https://github.com/terre-virtuelle/navisu/blob/master/branding/wiki/3DModels/models_1.png?raw=true)
